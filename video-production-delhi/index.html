@@ -1,6 +1,15 @@
 <!doctype html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-M7C8QDMP"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'GTM-M7C8QDMP');
+</script>
+
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="color-scheme" content="dark" />
@@ -60,5 +69,8 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:12px 0}footer a{color
 <nav aria-label="Services"><a href="/">Home</a><a href="/website-design-delhi/">Website Design</a><a href="/social-media-management-delhi/">Social Media Management</a><a href="/meta-google-ads-delhi/">Meta & Google Ads</a><a href="/whatsapp-automation-crm/">WhatsApp Automation & CRM</a></nav>
 <span>— Hanish Gupta</span>
 </div></footer>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest('a[href*="wa.me"]');if(a&&window.gtag){gtag('event','whatsapp_click',{event_category:'lead',event_label:a.href});}});
+</script>
 </body>
 </html>
